@@ -1,2 +1,23 @@
-# soc-lab-portfolio
-SOC analyst portfolio: SIEM lab, alert triage, and incident reports
+# SOC Lab Portfolio
+
+Hands-on home lab for entry-level SOC analyst skills, built by
+Carlos Calderon.
+
+## What I built
+A home SIEM lab in VirtualBox:
+- Wazuh SIEM server (v4.14.11)
+- Windows 11 VM with a Wazuh agent sending logs to the SIEM
+
+## Skills practiced
+- Reading Windows security logs (Event IDs 4624 and 4625)
+- Spotting repeated failed logons in a SIEM
+- Alert triage and incident documentation
+
+## Incident reports
+- [Repeated Failed Windows Logons](incident-report-failed-logons.md)
+
+## Background
+- CompTIA Security+
+- BA in Computer Information Science
+
+Connect with me on LinkedIn: www.linkedin.com/in/cac31
