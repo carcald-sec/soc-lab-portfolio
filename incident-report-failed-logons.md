@@ -28,6 +28,9 @@ Five failures in quick succession is the pattern of password
 guessing. In a real incident I would check whether a successful
 logon (4624) followed, which could mean the guessing worked.
 Here the cause is known, so this is a benign true positive.
+The isolated failure before the burst is consistent with a single
+mistyped password, while the burst of 5 within seconds fits
+automated guessing.
 
 Logon Type 2 means the attempts were made locally at the console,
 not over the network. Failures with Type 3 (network) or Type 10
