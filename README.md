@@ -14,7 +14,7 @@ A home SIEM lab in VirtualBox:
 - Alert triage and incident documentation
 
 ## Incident reports
-- [Repeated Failed Windows Logons](incident-report-failed-logons.md)
+screenshots/wazuh-failed-logons.png.
 
 ## Background
 - CompTIA Security+
