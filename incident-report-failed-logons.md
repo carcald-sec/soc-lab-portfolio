@@ -6,12 +6,14 @@
 - **Severity:** Low (Wazuh rule level 5)
 
 ## Summary
-Wazuh detected 5 failed logons on host win11-lab within about
-6 seconds. I triggered them myself to practice detection and triage.
+Wazuh recorded 6 failed logons on host win11-lab: one isolated
+failure, then a burst of 5 within about 6 seconds. I triggered
+them myself to practice detection and triage.
 
 ## Timeline
-- 02:01:34 - First failed logon recorded
-- 02:01:40 - Fifth failed logon recorded
+- 01:59:23 - Isolated failed logon recorded
+- 02:01:34 - First failed logon of the burst
+- 02:01:40 - Fifth failed logon of the burst
 - All events came from agent win11-lab
 
 ## Evidence
