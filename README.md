@@ -14,7 +14,7 @@ A home SIEM lab in VirtualBox:
 - Alert triage and incident documentation
 
 ## Incident reports
-screenshots/wazuh-failed-logons.png.
+- [Repeated Failed Windows Logons](incident-report-failed-logons.md) - Wazuh detected 6 failed logons on a Windows 11 host (lab exercise)
 
 ## Background
 - CompTIA Security+
