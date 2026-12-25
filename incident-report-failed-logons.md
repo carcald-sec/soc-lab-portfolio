@@ -21,7 +21,7 @@ them myself to practice detection and triage.
 - Matches Windows Event ID 4625
 - Logon Type: 2 (interactive, at the machine's console)
 
-![Failed logons in Wazuh](screenshots/wazuh-failed-logons.png)
+![Failed logons in Wazuh](wazuh-failed-logons.png)
 
 ## Analysis
 Five failures in quick succession is the pattern of password
