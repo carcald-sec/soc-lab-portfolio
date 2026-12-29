@@ -16,6 +16,7 @@ A home SIEM lab in VirtualBox:
 
 ## Incident reports
 - [Repeated Failed Windows Logons](incident-report-failed-logons.md) - Wazuh detected 6 failed logons on a Windows 11 host (lab exercise)
+- [SSH Failed Logons Followed by Success](incident-report-ssh-failed-logons.md) - Failed SSH logins against an Ubuntu host, then a success (lab exercise)
 
 ## Background
 - CompTIA Security+
