@@ -7,6 +7,7 @@ Carlos Calderon.
 A home SIEM lab in VirtualBox:
 - Wazuh SIEM server (v4.14.11)
 - Windows 11 VM with a Wazuh agent sending logs to the SIEM
+- Ubuntu VM with a Wazuh agent
 
 ## Skills practiced
 - Reading Windows security logs (Event IDs 4624 and 4625)
